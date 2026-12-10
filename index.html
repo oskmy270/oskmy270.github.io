@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Myrmex Labs</title>
+  <meta name="description" content="Small, focused apps that make healthy living simpler: games, fitness and productivity.">
+  <meta name="color-scheme" content="dark">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Myrmex Labs</p>
+      <h1>Apps that make healthy living a little simpler.</h1>
+      <p class="lead">
+        I build small, focused apps for iPhone and Mac. Each one takes something
+        that tends to eat time or energy and makes it easier, so there's more room
+        for moving, playing and being with the people around you.
+      </p>
+      <ul class="pillars">
+        <li><span class="dot games"></span>Games</li>
+        <li><span class="dot fitness"></span>Fitness</li>
+        <li><span class="dot productivity"></span>Productivity</li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h2 class="section-title">Apps</h2>
+
+    <!--
+      One app card per app. To add an app, copy a block and change:
+        - the icon (put a 256x256 PNG in icons/)
+        - name, category tag, platform and description
+        - the App Store link (https://apps.apple.com/app/idXXXXXXXXXX)
+    -->
+    <div class="apps">
+
+      <article class="app">
+        <img class="icon" src="icons/stackout.png" alt="Stackout app icon" width="72" height="72" loading="lazy">
+        <div class="body">
+          <div class="meta">
+            <span class="tag fitness">Fitness</span>
+            <span class="platform">iPhone &amp; Apple Watch</span>
+          </div>
+          <h3>Stackout <span class="sub">Custom Workout Timer</span></h3>
+          <p>Most workout timers make you fit your training into their format. Stackout works the other way around: stack timed blocks in any order, wrap them in loops, and let spoken cues guide you through it, with the timer on your Lock Screen and your wrist.</p>
+          <a class="store" href="https://apps.apple.com/app/id6830269406">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            View on the App Store
+          </a>
+        </div>
+      </article>
+
+      <article class="app">
+        <img class="icon" src="icons/shuffle-burn.png" alt="Shuffle Burn app icon" width="72" height="72" loading="lazy">
+        <div class="body">
+          <div class="meta">
+            <span class="tag fitness">Fitness</span>
+            <span class="tag games">Games</span>
+            <span class="platform">iPhone</span>
+          </div>
+          <h3>Shuffle Burn <span class="sub">Card Workout</span></h3>
+          <p>Draw a card, do the reps. A deck of cards becomes a workout: the card picks the exercise, the suit picks the count. Train alone or with up to ten friends sharing one deck, and see who ends up with the most reps.</p>
+          <a class="store" href="https://apps.apple.com/app/id6839385283">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            View on the App Store
+          </a>
+        </div>
+      </article>
+
+      <article class="app">
+        <img class="icon" src="icons/norsk-julafton.png" alt="Norsk Julafton app icon" width="72" height="72" loading="lazy">
+        <div class="body">
+          <div class="meta">
+            <span class="tag games">Games</span>
+            <span class="platform">iPhone</span>
+          </div>
+          <h3>Norsk Julafton <span class="sub">Norwegian Christmas – The Game</span></h3>
+          <p>The Christmas Eve gift game where everyone can win, and lose, their presents. Roll doubles to grab a gift, then steal from each other until a secret timer ends the game with a burst of Christmas music. In English and Swedish.</p>
+          <a class="store" href="https://apps.apple.com/app/id6830180207">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            View on the App Store
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="wrap footer">
+    <p>All apps on the <a href="https://apps.apple.com/developer/id6830180209">App Store</a>.</p>
+    <p class="small">© <span id="y">2026</span> Myrmex Labs</p>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
